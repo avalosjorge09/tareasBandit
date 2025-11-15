@@ -92,7 +92,7 @@ Este enfoque combina técnicas de búsqueda, filtrado y análisis de archivos, m
 
 ## 🔹 Password obtenido para el siguiente nivel
 
-📜 **Contraseña para Bandit 5:**  
+📜 **Contraseña para Bandit 6:**  
 `HWasnPhtq9AVKe0dmk45nxy20cvUa6EG`
 
 ---
