@@ -103,8 +103,8 @@ Así, `cat` puede procesarlo como un único archivo y mostrar su contenido.
 
 ## 🔹 Password obtenido para el siguiente nivel
 
-📜 **Contraseña para Bandit 3:**  
-`ZvmRTFUpTnJcPEqdSGjpOPNFH3NfFJ3V`
+📜 **Contraseña para Bandit 4:**  
+`2WmrDFRmJIq3IPxneAaMGhap0pFhF3NJ`
 
 ---
 

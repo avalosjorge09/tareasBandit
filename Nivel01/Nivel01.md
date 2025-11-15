@@ -58,8 +58,8 @@ El archivo **readme** es colocado por OverTheWire como mecanismo básico para en
 
 ## 🔹 Password obtenido para el siguiente nivel
 
-📜 **Contraseña para Bandit 1:**  
-`ZjLjTmM6FvvyRnrb2rfNWOZOTa6ip5If`
+📜 **Contraseña para Bandit 2:**  
+`263JGJPfgU6LtdEvgfWU1XP5yac29mFx`
 
 ## 🔹 Dificultades encontradas
 - Ninguna dificultad técnica.  

@@ -76,8 +76,8 @@ Así, `cat` recibe una ruta válida y muestra correctamente el contenido.
 
 ## 🔹 Password obtenido para el siguiente nivel
 
-📜 **Contraseña para Bandit 2:**  
-`263JGJPfgU6LtdEvgfWU1XP5yac29mFx`
+📜 **Contraseña para Bandit 3:**  
+`MNk8KNH3Usiio41PRUEoDFPqfxLPlSmx`
 
 ---
 
