@@ -1,4 +1,4 @@
-# REPORT CTF — Bandit Level 19 → Level 20
+# Bandit Level 19 → Level 20
 
 ## a) Título / identificación del nivel
 **Bandit Level 19 → Level 20**  
